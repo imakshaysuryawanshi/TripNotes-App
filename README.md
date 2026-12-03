@@ -8,7 +8,7 @@ Public web and deep-link invitation portal for **TripNotes** — a local-first A
 - **Invitation Redirect (`invite/index.html`)**: Converts clickable `https://` shared-trip invitation links (`https://imakshaysuryawanshi.github.io/TripNotes-App/invite?token=...`) into `tripnotes://invite?token=...` app deep links on Android.
 - **Privacy Policy ([`PRIVACY.md`](./PRIVACY.md) / `privacy/index.html`)**: Details how Personal Trips stay 100% local on-device and how optional Shared Trips sync data.
 - **Security Policy ([`SECURITY.md`](./SECURITY.md))**: Architecture safeguards and responsible vulnerability disclosure.
-- **License ([`LICENSE`](./LICENSE))**: MIT License.
+- **License ([`LICENSE`](./LICENSE))**: Apache License 2.0.
 
 ## Enabling GitHub Pages
 
